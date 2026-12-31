@@ -1,8 +1,11 @@
 name: Sync Berkeley classes to Supabase
 
 on:
-  schedule:
-    - cron: '0 9 * * *'
+  # Daily schedule paused: the Supabase project this pushes to is unreachable,
+  # so every scheduled run failed at "Push to Supabase". Restore
+  #   schedule:
+  #     - cron: '0 9 * * *'
+  # once SUPABASE_URL / SUPABASE_SERVICE_KEY point at a live project.
   workflow_dispatch:
 
 jobs:
